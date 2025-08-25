@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>    
+    <!-- Primary Colors -->
+    <color name="primary">#FB6D3A</color>
+    <color name="orange_primary">#FB6D3A</color>
+    <color name="primary_variant">#FF7622</color>
+    <color name="strong_orange">#E85A2B</color>
+    
+    <!-- Secondary Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="background_light">#F7F8F9</color>
+    
+    <!-- Common Colors -->
+    <color name="black">#FF000000</color>
+    
+    <!-- Semantic Color Names for Food Delivery -->
+    <color name="brand_orange">#FB6D3A</color>
+    <color name="brand_orange_light">#FFAA88</color>
+    <color name="brand_orange_dark">#D4521C</color>
+    <color name="accent_orange">#FF7622</color>
+    <color name="pure_white">#FFFFFF</color>
+    <color name="light_background">#F7F8F9</color>
+    
+    <!-- UI Component Colors -->
+    <color name="button_primary">#FB6D3A</color>
+    <color name="button_secondary">#FF7622</color>
+    <color name="surface_color">#FFFFFF</color>
+    <color name="background_color">#F7F8F9</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FF000000</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#CCCCCC</color>
+    <color name="text_light_hint">#E5E5E5</color>
+    <color name="input_background">#F8F9FA</color>
+    
+    <!-- Additional Utility Colors -->
+    <color name="light_gray">#F5F5F5</color>
+    <color name="divider_color">#E0E0E0</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="shadow_color">#20000000</color>
+    <color name="yellow">#FFD700</color>
+    <color name="green_completed">#4CAF50</color>
+    
+    <!-- Bottom Navigation Colors -->
+    <color name="nav_icon_selected">#FB6D3A</color>
+    <color name="nav_icon_unselected">#808080</color>
+    <color name="nav_background_selected">#FFF4F0</color>
+    <color name="purple_200">#BB86FC</color>
+</resources>

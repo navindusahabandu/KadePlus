@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Banner Box -->
+        <ImageView
+            android:id="@+id/iv_banner_box"
+            android:layout_width="match_parent"
+            android:layout_height="204dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/rounded_image_background"
+            android:clipToOutline="true"
+            android:contentDescription="Promotional Banner"
+            android:scaleType="centerCrop"
+            android:src="@drawable/box" />
+
+        <!-- Search Section -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_search"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:hint="Search..."
+            app:boxBackgroundMode="outline"
+            app:boxCornerRadiusTopStart="30dp"
+            app:boxCornerRadiusTopEnd="30dp"
+            app:boxCornerRadiusBottomStart="30dp"
+            app:boxCornerRadiusBottomEnd="30dp"
+            app:boxStrokeColor="@color/brand_orange"
+            app:hintTextColor="@color/text_secondary">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_search"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:inputType="text"
+                android:textSize="16sp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Filter Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Filter by Town"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Town Filter Buttons -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingEnd="16dp">
+
+                <!-- All Towns Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_all_towns"
+                    style="@style/Widget.Material3.Button.UnelevatedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/brand_orange"
+                    android:text="All"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    app:cornerRadius="18dp" />
+
+                <!-- Matara Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_matara"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:text="Matara"
+                    android:textColor="@color/brand_orange"
+                    android:textSize="14sp"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="@color/brand_orange" />
+
+                <!-- Weligama Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_weligama"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:text="Weligama"
+                    android:textColor="@color/brand_orange"
+                    android:textSize="14sp"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="@color/brand_orange" />
+
+                <!-- Mirissa Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_mirissa"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:text="Mirissa"
+                    android:textColor="@color/brand_orange"
+                    android:textSize="14sp"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="@color/brand_orange" />
+
+                <!-- Dikwella Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_dikwella"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="8dp"
+                    android:text="Dikwella"
+                    android:textColor="@color/brand_orange"
+                    android:textSize="14sp"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="@color/brand_orange" />
+
+                <!-- Akuressa Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_akuressa"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="Akuressa"
+                    android:textColor="@color/brand_orange"
+                    android:textSize="14sp"
+                    app:cornerRadius="18dp"
+                    app:strokeColor="@color/brand_orange" />
+
+            </LinearLayout>
+
+        </HorizontalScrollView>
+
+        <!-- Restaurants Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Popular Restaurants"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Restaurant Container -->
+        <LinearLayout
+            android:id="@+id/restaurant_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+
+</ScrollView>

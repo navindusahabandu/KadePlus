@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702215447777",
+    "project_id": "kadepluse-app",
+    "storage_bucket": "kadepluse-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702215447777:android:d4f816d85b8cf94c77c3a0",
+        "android_client_info": {
+          "package_name": "com.example.kadepluse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgrUC10kn56fpuYBcdD5MJrXQuQSdF_Io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

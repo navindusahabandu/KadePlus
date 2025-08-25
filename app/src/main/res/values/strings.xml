@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">KadePluse</string>
+    <string name="app_slogan">Delivering Happiness\nOne Bite at a Time</string>
+    <string name="splash_footer">Powered by Flavor &amp; Technology</string>
+    
+    <!-- User Roles -->
+    <string-array name="user_roles">
+        <item>Select Role</item>
+        <item>Customer</item>
+        <item>Business Owner</item>
+        <item>Delivery Agent</item>
+    </string-array>
+</resources>
